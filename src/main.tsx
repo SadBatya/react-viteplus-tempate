@@ -1,12 +1,15 @@
-import { StrictMode } from "react";
+import { StrictMode } from 'react'
+import { router } from '@/pages'
+import { createRoot } from 'react-dom/client'
+import { Providers } from '@/providers'
+import { RouterProvider } from 'react-router'
 
-import { createRoot } from "react-dom/client";
+import './index.css'
 
-import "./index.css";
-import App from "./App.tsx";
-
-createRoot(document.getElementById("root")!).render(
+createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <App />
+    <Providers>
+      <RouterProvider router={router} />
+    </Providers>
   </StrictMode>,
-);
+)

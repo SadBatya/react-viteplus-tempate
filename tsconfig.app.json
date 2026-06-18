@@ -22,7 +22,13 @@
     "noFallthroughCasesInSwitch": true,
     "paths": {
       "@/*": ["./src/*"],
-      "@/shared/*": ["./src/shared/*"]
+      "@/pages/*":["./src/pages/*"],
+      "@/connectors/*":["./src/connectors/*"],
+      "@/providers/*":["./src/providers/*"],
+      "@/widget/*":["./src/widget/*"],
+      "@/features/*":["./src/features/*"],
+      "@/entities/*":["./src/entities/*"],
+      "@/shared/*": ["./src/shared/*"],
     }
   },
   "include": ["src"]
