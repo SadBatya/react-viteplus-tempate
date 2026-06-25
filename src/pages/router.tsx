@@ -1,4 +1,4 @@
-import { HomePage } from './home-page'
+import { HomePage } from './HomePage/HomePage'
 
 import { createBrowserRouter } from 'react-router'
 

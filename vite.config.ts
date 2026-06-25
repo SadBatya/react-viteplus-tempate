@@ -13,6 +13,10 @@ export default defineConfig({
       '@features': path.resolve(__dirname, './src/features/index.ts'),
       '@entities': path.resolve(__dirname, './src/entities/index.ts'),
       '@connectors': path.resolve(__dirname, './src/connectors/index.ts'),
+      '@pages': path.resolve(__dirname, './src/pages/index.ts'),
+      '@widgets': path.resolve(__dirname, './src/widgets/index.ts'),
+      '@providers': path.resolve(__dirname, './src/providers/index.ts'),
+      '@shared': path.resolve(__dirname, './src/shared/*'),
     },
   },
 })
